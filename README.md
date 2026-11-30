@@ -158,9 +158,7 @@ The application tier has redundancy across two Availability Zones, but the singl
 
 The report documented HTTP access at `sudosu.shop`; current availability has not been verified. Application source archives were not supplied with the report and are not included in this documentation package.
 
-## Contributors
 
-Gourab Das · Rahul Sasmal · Animesh Pati · Sohag Hossain · Suman Maji
 
 **Institution:** DataSpace Academy
 
